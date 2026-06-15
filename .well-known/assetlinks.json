@@ -5,7 +5,8 @@
       "namespace": "android_app",
       "package_name": "io.github.dataonduty.bedtimeroutine",
       "sha256_cert_fingerprints": [
-        "58:72:28:04:D8:33:DC:47:74:BB:A3:4C:39:A9:C7:7D:93:EA:6F:50:00:72:37:F5:D8:C4:BF:01:DC:00:D8:4D"
+        "58:72:28:04:D8:33:DC:47:74:BB:A3:4C:39:A9:C7:7D:93:EA:6F:50:00:72:37:F5:D8:C4:BF:01:DC:00:D8:4D",
+        "81:D6:53:CD:C5:70:63:9D:FA:93:93:26:AF:88:96:18:37:3D:45:54:DA:A4:8C:73:E0:60:3C:39:84:4F:A3:B8"
       ]
     }
   }
